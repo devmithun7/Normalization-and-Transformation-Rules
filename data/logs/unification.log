@@ -1,0 +1,21 @@
+2026-05-28 16:58:25,056 [INFO] data_unification: Loading PEP from project C:\Users\devmi\.cursor\projects\C-Users-devmi-AppData-Local-Temp-61c3a52a-2491-44f0-89d3-ba1b2805382e\senior-living-demand-predictor\data\raw
+2026-05-28 16:58:25,578 [INFO] src.clean.demographics: PEP clean: 15720 → 15720 rows (0 removed)
+2026-05-28 16:58:25,579 [INFO] data_unification: Loading senior pop from project C:\Users\devmi\.cursor\projects\C-Users-devmi-AppData-Local-Temp-61c3a52a-2491-44f0-89d3-ba1b2805382e\senior-living-demand-predictor\data\raw
+2026-05-28 16:58:25,654 [INFO] src.clean.demographics: Senior pop clean: 3144 → 3144 rows (0 removed)
+2026-05-28 16:58:25,662 [INFO] data_unification: Loading CMS from project C:\Users\devmi\.cursor\projects\C-Users-devmi-AppData-Local-Temp-61c3a52a-2491-44f0-89d3-ba1b2805382e\senior-living-demand-predictor\data\raw
+2026-05-28 16:58:26,505 [INFO] src.clean.facilities: CMS clean: 14691 → 14690 facilities (1 removed)
+2026-05-28 16:58:27,338 [INFO] data_unification.io: Saved cleaned inputs to input (15720 + 3144 + 14690 rows)
+2026-05-28 16:58:27,338 [INFO] data_unification: === Applying normalization and unification rules ===
+2026-05-28 16:58:27,396 [INFO] data_unification.normalizers: Normalized PEP demographics: 15720 rows
+2026-05-28 16:58:27,417 [INFO] data_unification.normalizers: Normalized senior demographics: 3144 counties-years
+2026-05-28 16:58:27,457 [INFO] data_unification.normalizers: Merged demographics: 15720 county-years, 3144 counties
+2026-05-28 16:58:27,603 [INFO] data_unification.normalizers: Normalized facility records: 14690 rows
+2026-05-28 16:58:27,628 [WARNING] data_unification.unify: 463 facilities could not be matched to county FIPS
+2026-05-28 16:58:27,670 [INFO] data_unification.unify: County supply: 2786 counties
+2026-05-28 16:58:27,754 [INFO] data_unification.unify: Unified region panel: 15720 rows, 3144 counties
+2026-05-28 16:58:27,795 [INFO] data_unification.io: Wrote data\normalized\demographics_normalized.csv (15720 rows)
+2026-05-28 16:58:27,862 [INFO] data_unification.io: Wrote data\normalized\facilities_normalized.csv (14690 rows)
+2026-05-28 16:58:27,870 [INFO] data_unification.io: Wrote data\output\county_supply_unified.csv (2786 rows)
+2026-05-28 16:58:27,962 [INFO] data_unification.io: Wrote data\output\region_panel_unified.csv (15720 rows)
+2026-05-28 16:58:27,962 [INFO] data_unification.io: Wrote reference docs to reference
+2026-05-28 16:58:27,962 [INFO] data_unification: Unification complete. All data under C:\Users\devmi\.cursor\projects\C-Users-devmi-AppData-Local-Temp-61c3a52a-2491-44f0-89d3-ba1b2805382e\senior-living-demand-predictor\data_unification\data

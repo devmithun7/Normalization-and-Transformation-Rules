@@ -1,0 +1,11 @@
+# Data unification task — local paths (all under data_unification/data/)
+
+paths:
+  input_dir: "data/input"
+  normalized_dir: "data/normalized"
+  output_dir: "data/output"
+  reference_dir: "data/reference"
+  logs_dir: "data/logs"
+
+# Project-wide raw cache (ingest task); copied into data/input/ on each run
+project_raw_dir: "../data/raw"

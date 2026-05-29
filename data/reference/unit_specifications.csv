@@ -1,0 +1,13 @@
+field,unit,dtype,format
+total_population,persons,int,non-negative integer
+pop_65_plus,persons,int,non-negative integer
+pct_pop_65_plus,proportion,float,0.0–1.0
+certified_beds,beds,int,non-negative integer
+avg_residents,persons,float,"non-negative, ≤ beds"
+beds_per_1000_seniors,beds_per_1000,float,2 decimal places
+penetration_rate,ratio,float,residents / pop_65_plus
+occupancy_rate,ratio,float,residents / certified_beds
+pop_65_growth_yoy,proportion,float,YoY change
+overall_rating,ordinal,int,1–5 stars
+state_abbr,categorical,str,USPS 2-letter uppercase
+county_fips,categorical,str,5-digit zero-padded FIPS

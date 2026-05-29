@@ -66,8 +66,8 @@ Logical data model at the **county** grain.
 |    county_name_n  |       | PK year           |
 +--------+----------+       |    total_pop      |
          ^                  |    pop_65_plus    |
-         | maps             +---------+---------+
-         |                               |
+         | maps              +---------+---------+
+         |                              |
 +--------+----------+                    |
 | CLEANED_CMS_FAC   |                    |
 |-------------------|                    |
@@ -75,8 +75,8 @@ Logical data model at the **county** grain.
 |    state_abbr     |                    |
 |    county_name_n  |                    |
 +--------+----------+                    |
-         | normalizes                    |
-         v                               |
+         | normalizes                     |
+         v                                |
 +--------+----------+                    |
 | FACILITIES_NORM   |                    |
 |-------------------|                    |
@@ -86,7 +86,7 @@ Logical data model at the **county** grain.
          | aggregate by county            |
          v                                v
 +--------+----------+       +-----------+-----------+
-|  COUNTY_SUPPLY    |-----> | UNIFIED_REGION_PANEL  |
+|  COUNTY_SUPPLY    |-------> | UNIFIED_REGION_PANEL  |
 |-------------------| join  |-----------------------|
 | PK county_fips    |       | PK county_fips        |
 |    facility_count |       | PK year               |
